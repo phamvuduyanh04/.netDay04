@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.RazorAssemblyInfo.cache
+C:\Users\Admin\source\repos\Pvda Day04\Pvda Day04\obj\Debug\net8.0\Pvda Day04.RazorAssemblyInfo.cs
